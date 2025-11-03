@@ -1,21 +1,178 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bots Begone - GroupMe Moderator</title>
     <link rel="stylesheet" href="styles.css">
   </head>
 
   <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">Bots Begone 🤬</div>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#tutorial">Tutorial</a></li>
+          <li><a href="#contributing">Contributing</a></li>
+        </ul>
+      </div>
+    </nav>
+
     <section id="hero">
-      <h1>Bots Begone🤬</h1>
-      <h3>An automated GroupMe moderator</h3>
-      <p>for instantly removing spam, scam, and advertisement messages.</p>
+      <div class="hero-content">
+        <h1 class="hero-title">Bots Begone 🤬</h1>
+        <h2 class="hero-subtitle">An automated GroupMe moderator</h2>
+        <p class="hero-description">Instantly remove spam, scam, and advertisement messages from your GroupMe chats with intelligent automation.</p>
+        <div class="hero-buttons">
+          <a href="#tutorial" class="btn btn-primary">Get Started</a>
+          <a href="https://github.com/nathansantiago/groupme-mod-bot" class="btn btn-secondary">View on GitHub</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="feature-card-mini">
+          <span class="icon">🛡️</span>
+          <p>Real-time Protection</p>
+        </div>
+        <div class="feature-card-mini">
+          <span class="icon">⚡</span>
+          <p>Lightning Fast</p>
+        </div>
+        <div class="feature-card-mini">
+          <span class="icon">🎯</span>
+          <p>Highly Accurate</p>
+        </div>
+      </div>
     </section>
+
+    <section id="features">
+      <div class="container">
+        <h2 class="section-title">Why Choose Bots Begone?</h2>
+        <p class="section-subtitle">Powerful features to keep your GroupMe chats clean and safe</p>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🔍</div>
+            <h3>Smart Detection</h3>
+            <p>Advanced algorithms detect spam patterns, suspicious links, and common scam phrases before they disrupt your conversations.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Instant Action</h3>
+            <p>Messages are analyzed and removed in milliseconds, ensuring your chat stays clean without manual intervention.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3>Customizable Rules</h3>
+            <p>Configure your own blocked words, phrases, and patterns to match your community's specific needs and guidelines.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Privacy First</h3>
+            <p>Built with privacy in mind. Your chat data is processed securely and never stored permanently on our servers.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">🚀</div>
+            <h3>Zero Maintenance</h3>
+            <p>Once set up, the bot runs automatically 24/7 with no ongoing maintenance required from you or your moderators.</p>
+          </div>
+          
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Open Source</h3>
+            <p>Fully transparent and open source. Review the code, contribute improvements, or fork it for your own needs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="tutorial">
-      <h2>How to use it</h2>
+      <div class="container">
+        <h2 class="section-title">How to Set It Up</h2>
+        <p class="section-subtitle">Get your automated moderator running in just a few steps</p>
+        
+        <div class="tutorial-steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Create a GroupMe Bot</h3>
+              <p>Visit the GroupMe developer portal and create a new bot for your group. You'll receive a unique Bot ID that identifies your bot.</p>
+              <code>https://dev.groupme.com/bots</code>
+            </div>
+          </div>
+          
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Clone the Repository</h3>
+              <p>Clone this repository to your local machine and install the necessary dependencies using npm or your preferred package manager.</p>
+              <code>git clone https://github.com/nathansantiago/groupme-mod-bot.git</code>
+            </div>
+          </div>
+          
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Configure Your Environment</h3>
+              <p>Set up your environment variables including your Bot ID, access token, and any custom moderation rules you want to enforce.</p>
+              <code>BOT_ID=your_bot_id_here</code>
+            </div>
+          </div>
+          
+          <div class="step">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Deploy to Cloudflare Workers</h3>
+              <p>Deploy your bot to Cloudflare Workers for free, serverless hosting. The bot will automatically monitor your group and remove unwanted messages.</p>
+              <code>npm run deploy</code>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
+
     <section id="contributing">
-      <h2>Contributing</h2>
+      <div class="container">
+        <h2 class="section-title">Join the Community</h2>
+        <p class="section-subtitle">Help us make GroupMe safer for everyone</p>
+        
+        <div class="contributing-content">
+          <div class="contribute-card">
+            <h3>🐛 Report Issues</h3>
+            <p>Found a bug or have a feature request? Open an issue on GitHub and let us know. We review all submissions and prioritize based on community needs.</p>
+            <a href="https://github.com/nathansantiago/groupme-mod-bot/issues" class="btn btn-outline">Report an Issue</a>
+          </div>
+          
+          <div class="contribute-card">
+            <h3>💻 Contribute Code</h3>
+            <p>We welcome pull requests! Whether you're fixing bugs, adding features, or improving documentation, your contributions make a difference.</p>
+            <a href="https://github.com/nathansantiago/groupme-mod-bot/blob/main/CONTRIBUTING.md" class="btn btn-outline">View Guidelines</a>
+          </div>
+          
+          <div class="contribute-card">
+            <h3>⭐ Star the Project</h3>
+            <p>If you find this project useful, give it a star on GitHub! It helps others discover the project and motivates us to keep improving it.</p>
+            <a href="https://github.com/nathansantiago/groupme-mod-bot" class="btn btn-outline">Star on GitHub</a>
+          </div>
+        </div>
+      </div>
     </section>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Bots Begone. Open source under the MIT License.</p>
+        <div class="footer-links">
+          <a href="https://github.com/nathansantiago/groupme-mod-bot">GitHub</a>
+          <a href="https://github.com/nathansantiago/groupme-mod-bot/blob/main/LICENSE">License</a>
+          <a href="https://github.com/nathansantiago/groupme-mod-bot/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
